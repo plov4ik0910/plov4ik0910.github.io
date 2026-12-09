@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /insult-energy/css/
+Disallow: /insult-energy/js/
+Disallow: /insult-energy/images/
+Allow: /
+Sitemap: https://plov4ik0910.github.io/insult-energy/sitemap.xml
